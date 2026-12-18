@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+nltk
+vaderSentiment
+textblob
+wordcloud
+transformers
+torch
+xgboost
+networkx
+pyvis
+tqdm
